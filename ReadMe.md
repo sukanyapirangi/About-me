@@ -2,11 +2,11 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bitcount+Single&size=24&pause=1000&color=0AB91F&width=485&lines=>_Hi!,I'm+Sukanya" alt="Typing SVG" /></a> 
 ---
 <p>
-  <img align="right" src="https://github-readme-stats-sigma-five.vercel.app/api?username=anuzx&show_icons=true&theme=algolia" width="400" >
+  
     <b>[sukanyapirangi@github]:~$ cat about.txt</b> <br>
   <em>
     
-  `21 y/o full-stack developer and an avid Linux enthusiast`<br><br>
+  `22 y/o full-stack developer and an avid Linux enthusiast`<br><br>
   `Like to contribute in open source projects.`<br>
   `Interested in applied AI and Web3.`<br><br>
   `“Focused on building robust backends & resilient systems.”`
